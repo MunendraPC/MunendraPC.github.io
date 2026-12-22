@@ -8,6 +8,7 @@ const DETAILS = {
       "A Red-Handed rule: police can only hurt a player for a short window after that player is caught attacking.",
       "Knife with backstabs, pistol, blow-dart, flashbang and an armor vest pickup, with weapon switching.",
       "Hit feedback, weapon visuals and sounds, and death, spectating and respawn.",
+      "Tested with two players at once in Unity Multiplayer Play Mode (development screenshot above).",
     ],
   },
   "runebound-escape": {

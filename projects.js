@@ -1,7 +1,7 @@
 // Edit this list to change the projects.
 // To add your own picture: put it in images/ and set img: "images/name.jpg".
 const PROJECTS = [
-  { title: "Project Creances", cat: "games software", featured: true, tech: ["Unity", "C#", "PurrNet", "In development"],
+  { title: "Project Creances", img: "images/creances-test.jpg", cat: "games software", featured: true, tech: ["Unity", "C#", "PurrNet", "In development"],
     text: "Multiplayer social assassination game for 8 to 20 players. I lead and produce it, and build the networked combat." },
   { title: "RuneBound Escape", img: "images/runebound.jpg", cat: "games", featured: true, tech: ["Unreal Engine", "C++"],
     text: "First-person puzzle escape against a timer, with all gameplay systems written in C++.",
