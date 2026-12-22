@@ -1,5 +1,15 @@
 // Write-ups for the project pages. Only add what is true.
 const DETAILS = {
+  "project-creances": {
+    role: "Combat programmer on a team of three (in development)",
+    overview: "A multiplayer social assassination game built in Unity. Players belong to different factions, and attacking in the open has consequences.",
+    points: [
+      "Networked health and damage with PurrNet, using synced variables and server and observer calls.",
+      "A Red-Handed rule: police can only hurt a player for a short window after that player is caught attacking.",
+      "Knife with backstabs, pistol, blow-dart, flashbang and an armor vest pickup, with weapon switching.",
+      "Hit feedback, weapon visuals and sounds, and death, spectating and respawn.",
+    ],
+  },
   "runebound-escape": {
     role: "Personal project: gameplay programming (published as Moon Studios)",
     overview: "You wake up locked in a mysterious room with a huge countdown running. Search for clues, keys and hidden interactions, work out what the gargoyle statues do, and get the heavy exit door open before the timer hits zero. I made it to push past surface-level Unreal and get deeper into C++.",
