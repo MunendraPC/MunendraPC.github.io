@@ -1,7 +1,7 @@
 // Write-ups for the project pages. Only add what is true.
 const DETAILS = {
   "project-creances": {
-    role: "Combat programmer on a team of three (in development)",
+    role: "Project Lead, Game Developer and Producer on a team of three (in development)",
     overview: "A multiplayer social assassination game built in Unity. Players belong to different factions, and attacking in the open has consequences.",
     points: [
       "Networked health and damage with PurrNet, using synced variables and server and observer calls.",
