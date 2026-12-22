@@ -3,6 +3,9 @@
 const PROJECTS = [
   { title: "Project Creances", img: "images/creances-test.jpg", cat: "games software", featured: true, tech: ["Unity", "C#", "PurrNet", "In development"],
     text: "Multiplayer social assassination game for 8 to 20 players. I lead and produce it, and build the networked combat." },
+  { title: "Campus Help", img: "images/campus-help.jpg", cat: "software", featured: true, tech: ["FastAPI", "PostgreSQL", "React", "Local LLM"],
+    text: "Unofficial student project that answers questions from public NAU web pages and links to the source.",
+    links: [["Code", "https://github.com/MunendraPC/campus-help"]] },
   { title: "RuneBound Escape", img: "images/runebound.jpg", cat: "games", featured: true, tech: ["Unreal Engine", "C++"],
     text: "First-person puzzle escape against a timer, with all gameplay systems written in C++.",
     links: [["Play on itch.io", "https://mp2893.itch.io/runebound-escape"]] },

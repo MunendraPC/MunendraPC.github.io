@@ -11,6 +11,17 @@ const DETAILS = {
       "Tested with two players at once in Unity Multiplayer Play Mode (development screenshot above).",
     ],
   },
+  "campus-help": {
+    role: "Personal project (not affiliated with NAU)",
+    overview: "A web app that answers student questions from public NAU web pages and links to the source. It says when it does not know.",
+    points: [
+      "FastAPI backend with PostgreSQL storage and a React front end with accounts and chat history.",
+      "A language model running locally writes each answer from the retrieved passages and cites them.",
+      "Combined word and meaning search, which raised correct answers on 12 casually worded questions from 6 to 8.",
+      "On 34 questions worded like the pages it scored 32, one fewer than word search alone.",
+      "Automated tests run on GitHub. It runs locally; there is no live demo yet.",
+    ],
+  },
   "runebound-escape": {
     role: "Personal project: gameplay programming (published as Moon Studios)",
     overview: "You wake up locked in a mysterious room with a huge countdown running. Search for clues, keys and hidden interactions, work out what the gargoyle statues do, and get the heavy exit door open before the timer hits zero. I made it to push past surface-level Unreal and get deeper into C++.",
