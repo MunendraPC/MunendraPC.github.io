@@ -1,0 +1,9 @@
+.backdrop { position: fixed; inset: -60px; z-index: -1; background-size: cover; background-position: center; filter: blur(50px) brightness(.22) saturate(1.5); }
+.page { max-width: 900px; margin: 0 auto; padding: 120px 20px 60px; }
+.page h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.05; }
+.page h2 { margin: 40px 0 12px; font-size: 1.3rem; color: hsl(var(--hue) 80% 75%); }
+.page .summary { margin: 16px 0; font-size: 1.1rem; }
+.page .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
+.page img { display: block; width: 100%; border-radius: 16px; margin-top: 28px; border: 1px solid #ffffff1f; }
+.points { padding-left: 20px; display: grid; gap: 8px; }
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 56px; }

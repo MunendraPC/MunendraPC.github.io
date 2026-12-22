@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Munendra Choudhary | Game &amp; Software Developer</title>
+  <meta name="description" content="Games, software and graphics projects by Munendra Choudhary, Computer Science student at Northern Arizona University.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="stage.css">
+  <link rel="stylesheet" href="worlds.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a class="logo" href="#top">M<span class="moon" aria-hidden="true"></span>n</a>
+    <nav>
+      <a href="#worlds">Worlds</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="btn small" href="resume.pdf" download="Munendra_Choudhary_Resume.pdf">Resume</a>
+    </nav>
+  </header>
+
+  <section class="stage" id="top">
+    <div class="pin">
+      <div class="scene" aria-hidden="true"><div id="ring"></div></div>
+      <div class="viewer" aria-hidden="true">
+        <svg viewBox="0 0 200 440">
+          <ellipse cx="100" cy="428" rx="70" ry="9" fill="#000" opacity=".7"/>
+          <g class="legs">
+            <path d="M66 250h68l-3 58-7 98h-20l-3-92-2 92H77l-8-98z" fill="#7d8465"/>
+            <path d="M101 262l-2 52 2 92h3l3-92z" fill="#666d52"/>
+            <path d="M76 404h24l1 16q-2 8-16 8t-13-8z" fill="#ece9e2"/>
+            <path d="M100 404h24l4 16q1 8-13 8t-16-8z" fill="#ece9e2"/>
+            <path d="M72 420h29v4q-10 7-29 0zM99 420h29v4q-19 7-29 0z" fill="#b9b5ad"/>
+          </g>
+          <g class="torso">
+            <path d="M70 98q30-12 60 0 20 6 25 27l17 92-18 5-17-70 2 96q-39 12-78 0l2-96-17 70-18-5 17-92q5-21 25-27z" fill="#1d1c22"/>
+            <path d="M62 236q38 11 76 0v14q-38 12-76 0z" fill="#141318"/>
+            <path d="M41 139q10-5 17 6l-5 17-8-3-3 14-10-1zM159 139q-10-5-17 6l5 17 8-3 3 14 10-1z" fill="#8b4a9e"/>
+            <path d="M44 148l9 4-4 5 6 4-10-1-3 7zM156 148l-9 4 4 5-6 4 10-1 3 7z" fill="#e8e2ee"/>
+            <path d="M33 184l12 3-2 12-13-4zM167 184l-12 3 2 12 13-4z" fill="#b89ccc"/>
+            <path d="M75 97q25-9 50 0 2 30-25 46-27-16-25-46z" fill="#c9c8c6"/>
+            <path d="M82 103q18-5 36 0 0 20-18 31-18-11-18-31z" fill="#aeadab"/>
+            <path d="M28 213l18 5-3 11-18-5zM172 213l-18 5 3 11 18-5z" fill="#141318"/>
+            <path d="M27 225l15 4q2 20-7 24-10 0-11-9zM173 225l-15 4q-2 20 7 24 10 0 11-9z" fill="#b9774f"/>
+            <path d="M26 222l17 5-1 6-17-5z" fill="#23232b" stroke="#9aa3b5" stroke-width="1.5"/>
+            <path d="M175 224l-18 5" stroke="#dfe3ea" stroke-width="3" fill="none"/>
+          </g>
+          <g class="head">
+            <path d="M86 70h28l1 30q-15 8-30 0z" fill="#a96a45"/>
+            <ellipse cx="72" cy="60" rx="6" ry="10" fill="#b9774f"/>
+            <ellipse cx="128" cy="60" rx="6" ry="10" fill="#b9774f"/>
+            <path d="M74 52q0-30 26-30t26 30q0 34-26 38-26-4-26-38z" fill="#3a2b25"/>
+            <path d="M76 48q0-24 24-24t24 24q0 26-24 30-24-4-24-30z" fill="#1c1716"/>
+            <path d="M84 84q16 10 32 0-3 10-16 10t-16-10z" fill="#a96a45"/>
+            <path d="M73 52q-4-30 18-38 22-10 38 6 6 10-2 36-3-14-12-18-20 8-42 14z" fill="#151318"/>
+            <path d="M84 24q18-14 38-4M82 34q22-12 40-8M90 16q16-9 30 0" stroke="#4a4550" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+      <div class="stage-copy">
+        <p class="eyebrow">Graduating May 2027 · Open to game, software and AI roles</p>
+        <h1>Munendra<br><span>Choudhary</span></h1>
+        <p class="lead">Game programmer and software developer. I build worlds you can play and tools people use.</p>
+        <div class="actions">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+        <p class="hint">Drag to look around · Click a project · Scroll to dive in</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="worlds" id="worlds" aria-roledescription="carousel" aria-label="Featured worlds">
+    <div class="world-bg"></div>
+    <div class="motes" aria-hidden="true"></div>
+    <div class="world-inner">
+      <div class="world-text" aria-live="polite">
+        <p class="eyebrow">Step into a world</p>
+        <h2></h2>
+        <p class="world-desc"></p>
+        <p class="world-tech"></p>
+        <a class="btn" target="_blank" rel="noopener">Open</a>
+        <a class="btn ghost more">Read more</a>
+      </div>
+      <figure class="world-shot"><img alt="" draggable="false"></figure>
+    </div>
+    <div class="world-nav">
+      <button class="prev" aria-label="Previous project">←</button>
+      <div class="dots"></div>
+      <button class="next" aria-label="Next project">→</button>
+    </div>
+  </section>
+
+  <main>
+    <section id="about" class="about">
+      <figure class="portrait"><img src="images/me-gdc.jpg" alt="Munendra at GDC" loading="lazy"><figcaption>At GDC</figcaption></figure>
+      <div>
+        <h2>Hi, I'm Moon.</h2>
+        <p>I'm a Computer Science student at Northern Arizona University, emphasising game development. I program games, research how games can support speech practice, and lead a SanDisk-sponsored capstone team.</p>
+        <p>Outside the code I mentor at game jams, teach, show future engineers around campus and help run student communities.</p>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="games" aria-pressed="false">Games</button>
+        <button data-filter="software" aria-pressed="false">Software &amp; Graphics</button>
+        <button data-filter="design" aria-pressed="false">Design</button>
+      </div>
+      <div id="projects" class="grid"></div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li><time>Fall 2026 – now</time><h3>Undergraduate Researcher &amp; Game Developer</h3><p class="org">Playful Health Technology Lab, NAU</p><p>Programming and fixing SpokeIt, a released Android and iOS speech practice game, and running RITE playtests.</p></li>
+        <li><time>Feb 2025 – now</time><h3>Technical Game Programmer</h3><p class="org">Unspecified Studios</p><p>Gameplay systems and mechanics for Kingdom of Influence, working with designers and artists.</p></li>
+        <li><time>Fall 2026 – now</time><h3>Team Lead, SanDisk-sponsored Capstone</h3><p class="org">TLA Titans, NAU</p><p>Leading a three-person team and client meetings while extending a TLA+ specification-to-diagram workflow.</p></li>
+        <li><time>Sept 2026</time><h3>Invited Game Jam Mentor</h3><p class="org">Arizona Game Cup, University of Advancing Technology</p><p>Mentored student teams building Unity games over 72 hours, with teams from 10 Arizona colleges and universities.</p></li>
+        <li><time>Summer 2026</time><h3>Game Development Teacher</h3><p class="org">NAU Summer Camp</p><p>Taught game development with Construct and introductory Unity.</p></li>
+        <li><time>Feb 2025 – Dec 2026</time><h3>Web Designer &amp; Digital Media Assistant</h3><p class="org">NAU SBS</p><p>Website content, WordPress design and visual assets.</p></li>
+        <li><time>Aug 2024 – Aug 2025</time><h3>Student Developer</h3><p class="org">Information Technology Services, NAU</p><p>Built and documented OnBase and ServiceNow workflows for campus processes.</p></li>
+      </ol>
+
+      <h2>Leadership &amp; community</h2>
+      <ol class="timeline">
+        <li><time>Jan 2026 – now</time><h3>Engineering Ambassador</h3><p class="org">Steve Sanghi College of Engineering, NAU</p><p>Lead tours and presentations for prospective students; represent the college at recruitment events and panels.</p></li>
+        <li><time>Jul 2025 – now</time><h3>Community Assistant</h3><p class="org">Campus Living, NAU</p><p>Support a community of 300+ residents, resolving concerns and running events.</p></li>
+        <li><time>Student organisation</time><h3>President</h3><p class="org">NAU International Club</p><p>Led 20+ cultural events and campus collaborations.</p></li>
+        <li><time>Student organisation</time><h3>Vice President</h3><p class="org">NAU Game Design Club</p><p>Led Unity and Unreal Engine workshops and mentored members.</p></li>
+        <li><time>Jan 2025 – Summer 2026</time><h3>YSEALI Delegation Mentor</h3><p class="org">NAU</p></li>
+        <li><time>2024 – Jan 2026</time><h3>Programming Assistant</h3><p class="org">NAU Center for International Education</p></li>
+        <li><time>Nov 2024 – Feb 2026</time><h3>Owner</h3><p class="org">The Moon Store</p></li>
+        <li><time>May – Aug 2024</time><h3>Summer Housing Assistant</h3><p class="org">Campus Living, NAU</p><p>Front desk, housing logistics and 24-hour on-call shifts.</p></li>
+        <li><time>Mar – Aug 2023</time><h3>Graphic Designer</h3><p class="org">Waves Academics, Bhopal, India</p><p>Ran social media content that reached over 50,000.</p></li>
+        <li><time>Jan – Feb 2023</time><h3>International Student Ambassador</h3><p class="org">NAU</p><p>Welcomed incoming international students with orientation, registration and campus tours.</p></li>
+      </ol>
+
+      <div class="moments">
+        <figure class="wide"><img src="images/azgamecup.jpg" alt="Group photo at the Arizona Game Cup" loading="lazy"><figcaption>Arizona Game Cup</figcaption></figure>
+        <figure><img src="images/me-lamp.jpg" alt="Munendra sitting under a lamp" loading="lazy"><figcaption>Off the clock</figcaption></figure>
+        <figure><img src="images/swag.jpg" alt="Four Discord plush toys holding rubber ducks" loading="lazy"><figcaption>Conference loot</figcaption></figure>
+      </div>
+
+      <h2>Awards</h2>
+      <p class="awards">NAU International Excellence · International Student Involvement · Campus Heights Chairperson · Dean's List</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <h3>Languages</h3><p>C++, C#, C, Python, JavaScript, Lua, SQL, HTML, CSS, Assembly</p>
+        <h3>Game development</h3><p>Unreal Engine, Unity, Godot, Blueprints, Blender, Endstar, Construct</p>
+        <h3>Web &amp; backend</h3><p>React, Node.js, Express, FastAPI, REST APIs, WebSockets, Kafka</p>
+        <h3>Data</h3><p>PostgreSQL, MySQL, MongoDB, SQLite, Qdrant, ChromaDB</p>
+        <h3>AI</h3><p>Claude API, LangGraph, MCP, Llama 3.1, RAG, PyTorch, Hugging Face, scikit-learn, pandas</p>
+        <h3>Cloud &amp; tools</h3><p>AWS, Azure, Docker, GitHub Actions, Git, TLA+, ServiceNow, OnBase</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Let's build something.</h2>
+      <p>I'm looking for game development, software and AI roles starting after May 2027, anywhere in the US.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:choudharymunendrapratap@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/munendra-choudhary-87a613357/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/MunendraPC" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://mp2893.itch.io/" target="_blank" rel="noopener">itch.io</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Munendra (Moon) Choudhary</footer>
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
+  <script src="stage.js"></script>
+  <script src="worlds.js"></script>
+</body>
+</html>

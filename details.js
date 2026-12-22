@@ -1,0 +1,126 @@
+// Write-ups for the project pages. Only add what is true.
+const DETAILS = {
+  "runebound-escape": {
+    role: "Personal project: gameplay programming (published as Moon Studios)",
+    overview: "You wake up locked in a mysterious room with a huge countdown running. Search for clues, keys and hidden interactions, work out what the gargoyle statues do, and get the heavy exit door open before the timer hits zero. I made it to push past surface-level Unreal and get deeper into C++.",
+    points: [
+      "Wrote the gameplay in C++, keeping Blueprints for the UI layers only.",
+      "Built first-person object interaction with line and shape tracing, plus an inventory system.",
+      "Implemented the countdown, puzzle progression and an instant retry.",
+      "Managed collision and lighting states and synced audio triggers to play.",
+      "Used delegates and pointers to keep the different parts of the code organised.",
+      "Dressed the room with third-party asset packs, credited to their creators.",
+    ],
+    takeaway: "It taught me how to write cleaner, more scalable game logic, where systems talk through delegates and are not wired directly into each other.",
+    shots: ["images/runebound-menu.jpg"],
+  },
+  "stella-astrum": {
+    role: "Programmer on a team at Death Knight Studios",
+    overview: "A factory-building game set in space. You harvest elements from celestial bodies and move them around the map to make stars and planets. It began with people from Xbox Game Camp and the IGDA Phoenix chapter asking what they could build in 31 days, and launched on Steam on September 25, 2026.",
+    points: [
+      "Built the Planet Maker: it captures an asteroid, stores its elements and fills its storage sprites as it goes.",
+      "Let players choose which planet to make, each needing its own mix of elements.",
+      "Created the finished planet from the stored elements, fullest element first and rarer one on a tie, then launched it in the player's chosen direction.",
+      "Made nebulas slow down within range so they can be harvested, while accelerators and decelerators still move things around.",
+      "Added the upgrade tiers that unlock gas, ice and rock planets and speed up production.",
+    ],
+    shots: ["images/stella-factory.jpg"],
+  },
+  "spokeit": {
+    role: "Undergraduate Researcher and Game Developer, Playful Health Technology Lab (Fall 2026 to now)",
+    overview: "SpokeIt is a playful speech practice game, released on Android and iOS, developed as serious-games-for-health research under Dr. Jared Duval. It turns repetitive practice into something a player wants to come back to.",
+    points: [
+      "Program and implement major fixes to the released game.",
+      "Debug Unity C# and UI Toolkit layouts.",
+      "Correct profile alignment, spacing and display problems across screen ratios and Android devices.",
+      "Run Rapid Iterative Testing and Evaluation (RITE) playtests.",
+      "Document gameplay, caption, audio and readability bugs to guide fixes.",
+    ],
+    takeaway: "In a health game, a clipped caption or a misaligned button can stop someone practising, so small interface bugs matter.",
+    shots: ["images/spokeit-title.jpg"],
+  },
+  "kingdom-of-influence": {
+    role: "Technical Game Programmer, Unspecified Studios (Feb 2025 to now)",
+    overview: "A Unity team game with a focus on accessibility. I joined through NAU Venture Studio and work on the programming side with designers and artists.",
+    points: ["Implement gameplay systems, mechanics and game logic in C#.", "Turn design ideas into playable features.", "Work with designers and artists on accessibility-focused gameplay."],
+  },
+  "xbox-game-camp-team-spirit-award": {
+    role: "Programming and VFX",
+    overview: "A three-day game jam at Arizona State University with mentors from Xbox, Mojang and the Endless Games and Learning Lab. Our team built a puzzle game inspired by the classic Knight Lore, using an engine that was new to us.",
+    points: [
+      "Built in the Endstar engine, staying close to the spirit of classic isometric puzzle adventures.",
+      "Programmed placement logic and auto-fighting mechanics in Lua.",
+      "Worked on the visual effects and feel.",
+      "Our team received the Team Spirit and Camaraderie award.",
+    ],
+  },
+  "hook-runner": {
+    role: "Godot gameplay and C++ module development",
+    overview: "A 2D precision platformer built to test how far Godot can be extended. Movement and the grappling hook live in a custom C++ module instead of engine scripts.",
+    points: [
+      "A physics-driven grappling hook that does not rely on built-in joints.",
+      "Rope length you can change mid-swing.",
+      "Momentum kept through running, jumping, wall moves and swings.",
+      "Levels that teach the mechanics without heavy tutorials.",
+    ],
+    challenge: "Keeping the rope stable at high speed: no jitter or snapping, no tunnelling through walls, and movement kept in step with Godot's fixed physics tick.",
+    shots: ["images/hookrunner-editor.jpg"],
+  },
+  "parkour-rush": {
+    role: "Personal project: gameplay programming",
+    overview: "A vertical parkour prototype inspired by Only Up. You chain jumps and keep your momentum to climb a Japanese pagoda world, and a fall can send you a long way back.",
+    points: ["All gameplay written in Unreal C++, without Blueprints.", "Momentum-based movement and input handling.", "Vertical level design with progression upward.", "Jump height, fall speed and landing tuned through playtesting."],
+    challenge: "Making movement feel fast while staying predictable, including the edge cases: ledges, slopes and mid-air adjustments.",
+    shots: ["images/parkour-temple.jpg"],
+  },
+  "hell-of-a-kitchen": {
+    role: "Built the Eyeball Meatball minigame, ASU Unity Game Jam",
+    overview: "A creepy cooking game made of minigames. What you collect and how well you score in each one feeds into a final judging sequence.",
+    points: ["Owned one minigame from start to finish: gameplay logic and scoring.", "Made its visual effects, sound design and textures.", "Connected its score and ingredient output to the shared judging system.", "Coordinated integration with teammates building other minigames in parallel."],
+    challenge: "Fitting a complete, readable minigame that needs no tutorial into a 24-hour deadline.",
+  },
+  "sky-s-edge-the-phoenix-s-call": {
+    role: "Personal project, made with Construct",
+    overview: "You are a legendary phoenix restoring balance to a broken world. Soar between floating volcanic islands, each holding an ancient relic that has to be rekindled before the land collapses.",
+    points: ["Flight and exploration between floating islands.", "Elemental puzzles that unlock each relic.", "Playable in the browser."],
+  },
+  "the-paradox-of-time": {
+    role: "Personal project, written in Twine",
+    overview: "An interactive fiction adventure played entirely in the browser, where the story moves forward through the choices you click.",
+    points: ["Branching, choice-driven storytelling.", "Published on itch.io for browser play."],
+  },
+  "knight-s-adventure": {
+    role: "Personal learning project",
+    overview: "My early 2D platformer, built to learn the fundamentals that the later projects stand on.",
+    points: ["Player movement and jumping physics.", "Collision handling, enemies and a death animation.", "Coin collection and level completion."],
+    challenge: "Getting movement, animation timing and enemy behaviour to work together while keeping the code readable.",
+    shots: ["images/knights-level.jpg"],
+  },
+  "anaglyph-3d-ray-tracer": {
+    role: "Computer Graphics coursework, built with a partner (2026)",
+    overview: "A ray tracer written from scratch in C++ that reads a scene file and writes an image. The final step made its pictures pop out when viewed through red-blue glasses.",
+    points: ["Ray-sphere and ray-plane intersection.", "Diffuse and specular lighting, shadows and spotlights.", "Reflections and sphere texture mapping.", "Renders a left and a right eye view and combines them into one anaglyph image."],
+  },
+  "full-stack-blog": {
+    role: "Web coursework, 2026",
+    overview: "A small blogging app covering the whole path from a React screen to a PostgreSQL table.",
+    points: ["REST API built with Express.", "Sign-up, sign-in and session authentication.", "Create, read, update and delete posts.", "Only a post's author can edit or delete it."],
+  },
+  "3d-math-library": {
+    role: "Computer Graphics coursework, 2026",
+    overview: "The vector maths that rendering is built on, written as a C library with its own tests.",
+    points: ["Dot and cross products.", "Angles between vectors, reflection and normalization.", "A test program exercising every function."],
+  },
+  "findit-nau": {
+    role: "Frontend developer and UI/UX designer on a team",
+    overview: "A lost and found web app for Northern Arizona University, meant to replace word of mouth and bulletin boards with something searchable.",
+    points: ["Built the frontend in HTML, CSS and JavaScript.", "Designed item listings, post forms, item details and claim flows.", "Added image upload and form validation, connected to the backend APIs.", "Made it responsive and tested the interface with teammates."],
+    challenge: "Supporting several user flows while keeping each screen simple.",
+  },
+  "student-loan-crisis": {
+    role: "Co-designer with Sumit Patel",
+    overview: "A tabletop resource management game for 1 to 4 players. Over eight semesters you try to graduate with the least debt and the best mental health.",
+    points: ["Three resources to balance: money, time and mental health.", "Two actions a turn: study, work, relax or take a loan.", "Loans give 5 money now and cost 6 before graduation.", "An event card each semester: surprise expenses, scholarships, job offers and hard weeks."],
+    takeaway: "Every good option costs something else, which makes a familiar student problem easy to feel at the table.",
+  },
+};
